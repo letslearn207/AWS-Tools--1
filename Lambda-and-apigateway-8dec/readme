@@ -1,0 +1,8 @@
+Introduction to Serverless Computing
+AWS Lambda Fundamentals and Event-Driven Execution
+Lambda Architecture and Core Components
+Creating and Deploying AWS Lambda Functions
+Lambda Triggers and Event Sources (S3, EventBridge)
+Monitoring, Limits, and Best Practices for Lambda
+Amazon API Gateway Fundamentals
+Integrating API Gateway with AWS Lambda
